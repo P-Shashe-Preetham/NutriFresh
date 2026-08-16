@@ -1,0 +1,14 @@
+{
+  "name": "origins",
+  "version": "1.0.0",
+  "description": "Happy Egg UI Replica",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
