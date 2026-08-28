@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <filter id="shadow-hover" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="1" dy="3" stdDeviation="2" flood-color="#F6A21E" flood-opacity="0.5"/>
+  </filter>
+  <g filter="url(#shadow-hover)">
+    <!-- Egg outer shell -->
+    <path d="M18 3 C25 3 31 14 31 24 C31 29.5 25 33 18 33 C11 33 5 29.5 5 24 C5 14 11 3 18 3 Z" fill="#FFF3D6" stroke="#1C1C1C" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Golden radiant Yolk -->
+    <circle cx="18" cy="22" r="7.5" fill="#FF8B00" stroke="#1C1C1C" stroke-width="1.2"/>
+    <circle cx="16" cy="20" r="2.5" fill="#FFFFFF" opacity="0.85"/>
+    <path d="M11 11 C13 7.5 16 5.5 18 5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

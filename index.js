@@ -240,4 +240,99 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // 10. Custom Egg Cursor & Follower Logic
+  if (window.matchMedia('(pointer: fine)').matches) {
+    const follower = document.createElement('div');
+    follower.id = 'egg-cursor-follower';
+    follower.innerHTML = `
+      <div class="egg-cursor-inner">
+        <svg class="egg-cursor-svg" viewBox="0 0 32 32">
+          <g filter="drop-shadow(0px 2px 4px rgba(0,0,0,0.3))">
+            <path d="M16 3 C22.5 3 28 13.5 28 22.5 C28 27.5 22.5 31 16 31 C9.5 31 4 27.5 4 22.5 C4 13.5 9.5 3 16 3 Z" fill="#FFFBF0" stroke="#1C1C1C" stroke-width="2" stroke-linejoin="round"/>
+            <ellipse class="egg-cursor-yolk" cx="16" cy="21" rx="6" ry="5.5" fill="#F6A21E" stroke="#E65100" stroke-width="1"/>
+            <ellipse cx="14.5" cy="19.5" rx="2" ry="1.5" fill="#FFFFFF" opacity="0.8"/>
+            <path d="M10 11 C11.5 7.5 14 5.5 16 5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+          </g>
+        </svg>
+      </div>
+    `;
+    document.body.appendChild(follower);
+
+    let mouseX = -100;
+    let mouseY = -100;
+    let currentX = -100;
+    let currentY = -100;
+    let isVisible = false;
+    let lastTrailTime = 0;
+
+    window.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+
+      if (!isVisible) {
+        isVisible = true;
+        follower.classList.add('visible');
+      }
+
+      // Spawn subtle golden yolk particles when moving
+      const now = Date.now();
+      if (now - lastTrailTime > 65) {
+        createTrailParticle(e.clientX, e.clientY);
+        lastTrailTime = now;
+      }
+    });
+
+    document.addEventListener('mouseleave', () => {
+      isVisible = false;
+      follower.classList.remove('visible');
+    });
+
+    // Smooth lerp movement loop
+    function renderCursor() {
+      if (isVisible) {
+        currentX += (mouseX - currentX) * 0.25;
+        currentY += (mouseY - currentY) * 0.25;
+        follower.style.transform = `translate3d(${currentX}px, ${currentY}px, 0)`;
+      }
+      requestAnimationFrame(renderCursor);
+    }
+    requestAnimationFrame(renderCursor);
+
+    // Interactive Hover Listeners
+    const interactiveSelector = 'a, button, input, select, textarea, .btn-stamp, .btn-pill, .scale-node-wrapper, .faq-trigger, .blog-card-item, .store-card, [role="button"]';
+    
+    document.addEventListener('mouseover', (e) => {
+      if (e.target.closest(interactiveSelector)) {
+        follower.classList.add('egg-hover');
+      }
+    });
+
+    document.addEventListener('mouseout', (e) => {
+      if (e.target.closest(interactiveSelector)) {
+        follower.classList.remove('egg-hover');
+      }
+    });
+
+    document.addEventListener('mousedown', () => {
+      follower.classList.add('egg-active');
+    });
+
+    document.addEventListener('mouseup', () => {
+      follower.classList.remove('egg-active');
+    });
+
+    function createTrailParticle(x, y) {
+      const trail = document.createElement('div');
+      trail.className = 'egg-cursor-trail';
+      trail.style.left = `${x}px`;
+      trail.style.top = `${y}px`;
+      document.body.appendChild(trail);
+
+      setTimeout(() => {
+        trail.remove();
+      }, 500);
+    }
+  }
+
 });
+
