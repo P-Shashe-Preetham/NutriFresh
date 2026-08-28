@@ -4,7 +4,7 @@
   "description": "Happy Egg UI Replica",
   "main": "index.html",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host 127.0.0.1 --port 3000",
     "build": "vite build"
   },
   "dependencies": {},
