@@ -54,11 +54,23 @@ header {
   width: 100%;
   height: 90px;
   z-index: 999;
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
   padding: 0 40px;
   transition: background-color 0.4s ease, height 0.4s ease;
+}
+
+header > .nav-menu-toggle {
+  justify-self: start;
+}
+
+header > .logo-wrapper {
+  justify-self: center;
+}
+
+header > .btn-stamp {
+  justify-self: end;
 }
 
 header.sticky {
@@ -91,10 +103,11 @@ header.sticky {
   cursor: pointer;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 
 .brand-logo-img {
-  height: 52px;
+  height: 48px;
   width: auto;
   max-width: 220px;
   object-fit: contain;
@@ -105,6 +118,7 @@ header.sticky {
   box-shadow: none;
   transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), filter 0.25s ease;
   display: block;
+  margin: 0 auto;
 }
 
 .brand-logo-img:hover {
@@ -912,11 +926,27 @@ header.sticky {
 }
 
 .menu-header {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
   width: 100%;
   margin-bottom: 60px;
+}
+
+.menu-header > .menu-close-btn {
+  justify-self: start;
+}
+
+.menu-header > a,
+.menu-header > .logo-wrapper {
+  justify-self: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu-header > .btn-stamp {
+  justify-self: end;
 }
 
 .menu-close-btn {
@@ -2064,12 +2094,13 @@ footer {
   }
   .brand-logo-img {
     height: 38px;
-    padding: 3px 8px;
-    border-radius: 8px;
-    max-width: 140px;
+    padding: 0;
+    border-radius: 0;
+    max-width: 150px;
   }
   .footer-logo {
-    height: 44px;
+    height: 48px;
+    max-width: 180px;
   }
   .btn-stamp {
     padding: 8px 16px;
