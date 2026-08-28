@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Become a NutriFresh Farmer | Sustainable Poultry Partnership</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+  <!-- SVG Scalloped Clip Path for Stamp Button -->
+  <svg style="position: absolute; width: 0; height: 0;" width="0" height="0">
+    <defs>
+      <clipPath id="stamp-clip" clipPathUnits="objectBoundingBox">
+        <path d="M 0,0.15 
+                 C 0.05,0.05 0.1,0.15 0.1,0.15 
+                 C 0.15,0.05 0.2,0.15 0.2,0.15 
+                 C 0.25,0.05 0.3,0.15 0.3,0.15 
+                 C 0.35,0.05 0.4,0.15 0.4,0.15 
+                 C 0.45,0.05 0.5,0.15 0.5,0.15 
+                 C 0.55,0.05 0.6,0.15 0.6,0.15 
+                 C 0.65,0.05 0.7,0.15 0.7,0.15 
+                 C 0.75,0.05 0.8,0.15 0.8,0.15 
+                 C 0.85,0.05 0.9,0.15 0.9,0.15 
+                 C 0.95,0.05 1,0.15 1,0.15 
+                 L 1,0.85 
+                 C 0.95,0.95 0.9,0.85 0.9,0.85 
+                 C 0.85,0.95 0.8,0.85 0.8,0.85 
+                 C 0.75,0.95 0.7,0.85 0.7,0.85 
+                 C 0.65,0.95 0.6,0.85 0.6,0.85 
+                 C 0.55,0.95 0.5,0.85 0.5,0.85 
+                 C 0.45,0.95 0.4,0.85 0.4,0.85 
+                 C 0.35,0.95 0.3,0.85 0.3,0.85 
+                 C 0.25,0.95 0.2,0.85 0.2,0.85 
+                 C 0.15,0.95 0.1,0.85 0.1,0.85 
+                 C 0.05,0.95 0,0.85 0,0.85 
+                 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- Navigation Header -->
+  <header id="main-header">
+    <button class="nav-menu-toggle" id="menu-open-btn" aria-label="Open Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="logo-wrapper">
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+    </div>
+    <a href="./stores.html" class="btn-stamp">get eggs.</a>
+  </header>
+
+  <!-- Fullscreen Navigation Drawer -->
+  <div class="menu-drawer" id="menu-drawer">
+    <div class="menu-header">
+      <button class="menu-close-btn" id="menu-close-btn" aria-label="Close Menu">
+        <span></span>
+        <span></span>
+      </button>
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+      <a href="./stores.html" class="btn-stamp">get eggs.</a>
+    </div>
+
+    <div class="menu-content">
+      <div class="menu-primary-links">
+        <a href="./index.html" class="menu-link">Home</a>
+        <a href="./eggs.html" class="menu-link">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="menu-link">Our Farms</a>
+        <a href="./farmer.html" class="menu-link" style="color: var(--navy-blue);">Become a Farmer</a>
+        <a href="./about.html" class="menu-link">About Us</a>
+        <a href="./blog.html" class="menu-link">Blog</a>
+        <a href="./stores.html" class="menu-link">Store Locator</a>
+      </div>
+      <div class="menu-sub-links">
+        <a href="#why-partner" class="menu-sub-link">Partner Benefits</a>
+        <a href="#farmer-journey" class="menu-sub-link">Farmer Journey</a>
+        <a href="#apply-form" class="menu-sub-link">Apply Now</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-sub-link">Farmer Support Helpline</a>
+      </div>
+      <div class="menu-contact-col">
+        <h4 class="menu-contact-title">Farmer Helpline</h4>
+        <p class="menu-contact-desc">Talk to our agricultural field team today!</p>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-email">contact@nutrifresheggs.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="page-hero" style="background: linear-gradient(180deg, rgba(28,28,28,0.75) 0%, rgba(246,162,30,0.5) 100%), url('./assets/farmer_portrait.png') center/cover no-repeat;">
+    <div class="page-hero-content reveal-slide-up">
+      <span class="page-hero-tag">Agricultural Partnership</span>
+      <h1 class="page-hero-title">grow with nutrifresh.<br>lead ethical farming.</h1>
+      <p class="page-hero-subtitle">
+        Turn your land into a sustainable free-range poultry sanctuary. We provide complete technical setup, Ayurvedic herbal feed formulas, veterinary guidance, and 100% guaranteed egg buyback.
+      </p>
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <a href="#apply-form" class="btn-pill orange">Apply for Partnership</a>
+        <a href="#why-partner" class="btn-pill yellow">Why Partner With Us</a>
+      </div>
+    </div>
+
+    <!-- Organic Bottom Wavy Divider -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f9f7f2"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Why Become a NutriFresh Farmer -->
+  <section class="page-section beige" id="why-partner">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">Farmer Support System</span>
+      <h2 class="section-title">why partner with suregrow</h2>
+      <p class="section-desc">We build long-term, profitable relationships with passionate land owners and local farmers.</p>
+    </div>
+
+    <div class="values-grid-layout reveal-slide-up">
+      <div class="value-card-box">
+        <span class="value-card-icon">💵</span>
+        <h3 class="value-card-title">Guaranteed Buyback</h3>
+        <p class="value-card-text">Never worry about egg market price fluctuations. We buy back 100% of your farm's egg output at agreed, fixed rates.</p>
+      </div>
+
+      <div class="value-card-box">
+        <span class="value-card-icon">🏡</span>
+        <h3 class="value-card-title">Pasture & Barn Setup</h3>
+        <p class="value-card-text">Our agronomy experts design your 100 sq ft/bird pastures, night shelters, nest boxes, and perch architecture.</p>
+      </div>
+
+      <div class="value-card-box">
+        <span class="value-card-icon">🌱</span>
+        <h3 class="value-card-title">Ayurvedic Feed Supply</h3>
+        <p class="value-card-text">Receive our proprietary feed blends packed with Brahmi, Basil, Sweet Flag, Turmeric, and Neem directly at your farm door.</p>
+      </div>
+
+      <div class="value-card-box">
+        <span class="value-card-icon">🩺</span>
+        <h3 class="value-card-title">24/7 Field Support</h3>
+        <p class="value-card-text">Dedicated poultry veterinarians and field officers visit your farm regularly to ensure flock health and stress-free care.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Farmer Journey Sequence -->
+  <section class="page-section white" id="farmer-journey">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">Simple 4-Step Process</span>
+      <h2 class="section-title">your path to free-range success</h2>
+      <p class="section-desc">From initial site inspection to your first harvest of golden-orange yolk eggs.</p>
+    </div>
+
+    <div class="process-grid reveal-slide-up">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <h3 class="step-title">Connect & Inquiry</h3>
+        <p class="step-desc">Fill out our simple application form below with your land location, available acreage, and contact details.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <h3 class="step-title">Pasture Inspection</h3>
+        <p class="step-desc">Our agricultural officers visit your land to evaluate soil quality, shade coverage, water source, and air flow.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <h3 class="step-title">Sanctuary Setup</h3>
+        <p class="step-desc">Construct RSPCA-standard shelters, set up perches, and receive healthy heritage hen stocks and Ayurvedic feed.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <h3 class="step-title">Daily Harvest & Income</h3>
+        <p class="step-desc">Collect fresh eggs daily from private nest boxes and receive prompt weekly buyback payments from NutriFresh.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Application Form Section -->
+  <section class="page-section dark" id="apply-form">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">Start Your Journey</span>
+      <h2 class="section-title">farmer partnership application</h2>
+      <p class="section-desc">Take the first step toward ethical poultry farming. Fill in your details below.</p>
+    </div>
+
+    <div class="form-container-box reveal-slide-up">
+      <form id="farmer-app-form">
+        <div class="form-grid-2">
+          <div class="form-group-item">
+            <label class="form-label-text" for="farmer-name">Full Name *</label>
+            <input type="text" id="farmer-name" class="form-input-field" placeholder="e.g. Ramesh Kumar" required>
+          </div>
+
+          <div class="form-group-item">
+            <label class="form-label-text" for="farmer-phone">Phone Number *</label>
+            <input type="tel" id="farmer-phone" class="form-input-field" placeholder="e.g. +91 98765 43210" required>
+          </div>
+
+          <div class="form-group-item">
+            <label class="form-label-text" for="farmer-email">Email Address *</label>
+            <input type="email" id="farmer-email" class="form-input-field" placeholder="e.g. ramesh@gmail.com" required>
+          </div>
+
+          <div class="form-group-item">
+            <label class="form-label-text" for="farmer-location">Farm Location / City *</label>
+            <input type="text" id="farmer-location" class="form-input-field" placeholder="e.g. Hosur, Tamil Nadu" required>
+          </div>
+
+          <div class="form-group-item">
+            <label class="form-label-text" for="farmer-land">Land Size (Acres / Sq Ft) *</label>
+            <input type="text" id="farmer-land" class="form-input-field" placeholder="e.g. 3 Acres" required>
+          </div>
+
+          <div class="form-group-item">
+            <label class="form-label-text" for="farmer-exp">Farming Experience</label>
+            <select id="farmer-exp" class="form-select-field">
+              <option value="beginner">New to Poultry Farming</option>
+              <option value="experienced">1-3 Years Experience</option>
+              <option value="veteran">3+ Years Commercial Farming</option>
+            </select>
+          </div>
+
+          <div class="form-group-item full">
+            <label class="form-label-text" for="farmer-msg">Additional Information / Message</label>
+            <textarea id="farmer-msg" class="form-textarea-field" placeholder="Tell us about your land, water availability, or any questions you have..."></textarea>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 25px;">
+          <button type="submit" class="btn-pill orange form-submit-btn" style="width: 100%; max-width: 400px;">Submit Application</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="wave-divider" style="top: -59px; bottom: auto;">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f6a21e"></path>
+      </svg>
+    </div>
+
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo-text" style="text-align: left; font-size: 2.2rem; color: var(--navy-blue);">
+          nutrifresh <span class="logo-sub">eggs</span>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Explore</h4>
+        <a href="./index.html" class="footer-link">Home</a>
+        <a href="./eggs.html" class="footer-link">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="footer-link">Our Farms</a>
+        <a href="./farmer.html" class="footer-link">Become a Farmer</a>
+        <a href="./about.html" class="footer-link">About Us</a>
+        <a href="./blog.html" class="footer-link">Blog</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Support & Contact</h4>
+        <a href="./index.html#faq" class="footer-link">FAQs</a>
+        <a href="./farmer.html" class="footer-link">Become a Partner</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="footer-link">Farm Visits</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Suregrow Farms Pvt. Ltd. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

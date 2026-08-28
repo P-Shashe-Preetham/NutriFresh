@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Farms | NutriFresh Free Range Hen Sanctuaries</title>
+  <link rel="stylesheet" href="./index.css">
+  <!-- Leaflet CSS for Branded Interactive Map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+  <!-- SVG Scalloped Clip Path for Stamp Button -->
+  <svg style="position: absolute; width: 0; height: 0;" width="0" height="0">
+    <defs>
+      <clipPath id="stamp-clip" clipPathUnits="objectBoundingBox">
+        <path d="M 0,0.15 
+                 C 0.05,0.05 0.1,0.15 0.1,0.15 
+                 C 0.15,0.05 0.2,0.15 0.2,0.15 
+                 C 0.25,0.05 0.3,0.15 0.3,0.15 
+                 C 0.35,0.05 0.4,0.15 0.4,0.15 
+                 C 0.45,0.05 0.5,0.15 0.5,0.15 
+                 C 0.55,0.05 0.6,0.15 0.6,0.15 
+                 C 0.65,0.05 0.7,0.15 0.7,0.15 
+                 C 0.75,0.05 0.8,0.15 0.8,0.15 
+                 C 0.85,0.05 0.9,0.15 0.9,0.15 
+                 C 0.95,0.05 1,0.15 1,0.15 
+                 L 1,0.85 
+                 C 0.95,0.95 0.9,0.85 0.9,0.85 
+                 C 0.85,0.95 0.8,0.85 0.8,0.85 
+                 C 0.75,0.95 0.7,0.85 0.7,0.85 
+                 C 0.65,0.95 0.6,0.85 0.6,0.85 
+                 C 0.55,0.95 0.5,0.85 0.5,0.85 
+                 C 0.45,0.95 0.4,0.85 0.4,0.85 
+                 C 0.35,0.95 0.3,0.85 0.3,0.85 
+                 C 0.25,0.95 0.2,0.85 0.2,0.85 
+                 C 0.15,0.95 0.1,0.85 0.1,0.85 
+                 C 0.05,0.95 0,0.85 0,0.85 
+                 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- Navigation Header -->
+  <header id="main-header">
+    <button class="nav-menu-toggle" id="menu-open-btn" aria-label="Open Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="logo-wrapper">
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+    </div>
+    <a href="./stores.html" class="btn-stamp">get eggs.</a>
+  </header>
+
+  <!-- Fullscreen Navigation Drawer -->
+  <div class="menu-drawer" id="menu-drawer">
+    <div class="menu-header">
+      <button class="menu-close-btn" id="menu-close-btn" aria-label="Close Menu">
+        <span></span>
+        <span></span>
+      </button>
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+      <a href="./stores.html" class="btn-stamp">get eggs.</a>
+    </div>
+
+    <div class="menu-content">
+      <div class="menu-primary-links">
+        <a href="./index.html" class="menu-link">Home</a>
+        <a href="./eggs.html" class="menu-link">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="menu-link" style="color: var(--navy-blue);">Our Farms</a>
+        <a href="./farmer.html" class="menu-link">Become a Farmer</a>
+        <a href="./about.html" class="menu-link">About Us</a>
+        <a href="./blog.html" class="menu-link">Blog</a>
+        <a href="./stores.html" class="menu-link">Store Locator</a>
+      </div>
+      <div class="menu-sub-links">
+        <a href="#farm-map" class="menu-sub-link">Farm Locations</a>
+        <a href="./index.html#faq" class="menu-sub-link">RSPCA Space Standards</a>
+        <a href="./farmer.html" class="menu-sub-link">Partner Your Farm</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-sub-link">Book Farm Visit</a>
+      </div>
+      <div class="menu-contact-col">
+        <h4 class="menu-contact-title">Visit Our Farms</h4>
+        <p class="menu-contact-desc">We schedule farm tours for curious customers!</p>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-email">contact@nutrifresheggs.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="page-hero" style="background: linear-gradient(180deg, rgba(28,28,28,0.75) 0%, rgba(46,125,50,0.5) 100%), url('./assets/hen_pasture.png') center/cover no-repeat;">
+    <div class="page-hero-content reveal-slide-up">
+      <span class="page-hero-tag">Pasture Raised Hen Sanctuaries</span>
+      <h1 class="page-hero-title">where happy hens<br>roam in sunshine.</h1>
+      <p class="page-hero-subtitle">
+        Step inside Suregrow Farms. Every bird enjoys 100 sq ft of lush rotating pasture, shade trees, dust-bathing hollows, and 24/7 Ayurvedic herbal care.
+      </p>
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <a href="#story-sequence" class="btn-pill green">The Farm Journey</a>
+        <a href="#farm-map" class="btn-pill yellow">View Farm Locations</a>
+      </div>
+    </div>
+
+    <!-- Organic Bottom Wavy Divider -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f9f7f2"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Farm Storytelling Scroll Sequence -->
+  <section class="page-section beige" id="story-sequence">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">Inside The Sanctuary</span>
+      <h2 class="section-title">the 5 pillars of nutrifresh farming</h2>
+      <p class="section-desc">Experience how responsible, ethical agriculture leads to the finest pasture-raised eggs in India.</p>
+    </div>
+
+    <div class="story-stage-container">
+      <!-- Stage 01 -->
+      <div class="story-stage-card reveal-slide-up">
+        <div>
+          <span class="story-num">01 — THE FARM</span>
+          <h3 class="story-stage-title">Rolling Green Pastures</h3>
+          <p class="story-stage-desc">
+            Unlike commercial warehouses that crowd thousands of hens into wire battery cages, our farms provide <strong>100 sq ft per bird</strong> in rotating open fields. Hens spend their day foraging in fresh grass, socializing under shade trees, and dust-bathing in clean soil.
+          </p>
+        </div>
+        <div class="story-stage-image-col">
+          <img src="./assets/hen_pasture.png" alt="NutriFresh rolling pastures" class="story-stage-img">
+        </div>
+      </div>
+
+      <!-- Stage 02 -->
+      <div class="story-stage-card reveal-slide-up">
+        <div>
+          <span class="story-num">02 — THE FARMERS</span>
+          <h3 class="story-stage-title">Dedicated Caretakers</h3>
+          <p class="story-stage-desc">
+            Founded by Suregrow Farms Pvt. Ltd. in 2015, our farmers keep an eye on flock health around the clock. We practice <strong>zero de-beaking</strong> — our hens retain their full beak to forage, clean feathers, and express natural behavior.
+          </p>
+        </div>
+        <div class="story-stage-image-col">
+          <img src="./assets/farmer_portrait.png" alt="Suregrow farmer caring for flock" class="story-stage-img">
+        </div>
+      </div>
+
+      <!-- Stage 03 -->
+      <div class="story-stage-card reveal-slide-up">
+        <div>
+          <span class="story-num">03 — THE HENS</span>
+          <h3 class="story-stage-title">Happy & Free-Roaming Flocks</h3>
+          <p class="story-stage-desc">
+            Our hens form natural social cliques, roam without stress, and sleep safely at night in airy, uncrowded barns providing 2 sq ft per bird with comfortable wooden perches. Healthy, stress-free hens lay nutrient-dense eggs.
+          </p>
+        </div>
+        <div class="story-stage-image-col">
+          <img src="./assets/chicken.png" alt="Free range NutriFresh hen" class="story-stage-img">
+        </div>
+      </div>
+
+      <!-- Stage 04 -->
+      <div class="story-stage-card reveal-slide-up">
+        <div>
+          <span class="story-num">04 — THE CARE</span>
+          <h3 class="story-stage-title">Ayurvedic Herbal Diet</h3>
+          <p class="story-stage-desc">
+            We feed our hens 100% vegetarian whole grains blended with 8 therapeutic medicinal herbs: <strong>Brahmi, Basil, Sweet Flag, Turmeric, Nilavembu, KeelaNelli, Neem, and Aloevera</strong>. Zero antibiotics, zero steroids, zero growth hormones.
+          </p>
+        </div>
+        <div class="story-stage-image-col">
+          <img src="./assets/herbal_feed.png" alt="Ayurvedic herbal poultry feed" class="story-stage-img">
+        </div>
+      </div>
+
+      <!-- Stage 05 -->
+      <div class="story-stage-card reveal-slide-up">
+        <div>
+          <span class="story-num">05 — THE EGGS</span>
+          <h3 class="story-stage-title">Upright Golden Orange Yolks</h3>
+          <p class="story-stage-desc">
+            Hens lay quietly in private wooden nest boxes. Our eggs are hand-collected, kept unwashed to protect the natural protective bloom coating, and delivered point-down for pristine kitchen freshness.
+          </p>
+        </div>
+        <div class="story-stage-image-col">
+          <img src="./assets/blog_yolk_dish.png" alt="Fresh golden orange yolk eggs" class="story-stage-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FARM LOCATIONS MAP SECTION -->
+  <section class="page-section white" id="farm-map">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">Transparent Agriculture</span>
+      <h2 class="section-title">our farm locations</h2>
+      <p class="section-desc">Explore our flagship Suregrow sanctuaries and partner pasture locations across South India.</p>
+    </div>
+
+    <div class="map-section-wrapper reveal-slide-up">
+      <div class="map-card-frame">
+        <div id="farm-map-view" class="map-container-box"></div>
+      </div>
+
+      <!-- Farm Location Info Cards Grid -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 40px;">
+        <div style="background-color: var(--beige-bg); border: 2px solid var(--navy-blue); border-radius: 16px; padding: 25px;">
+          <span style="color: var(--brand-orange); font-weight: 800; font-family: var(--font-headings);">FLAGSHIP SANCTUARY</span>
+          <h3 style="font-size: 1.8rem; margin: 8px 0; color: var(--navy-blue);">Suregrow Farm #1 (Hosur)</h3>
+          <p style="font-size: 0.95rem; color: var(--dark-text); margin-bottom: 12px;">Spacious 25-acre rolling green pasture model farm with RSPCA standard shelters and Ayurvedic feed mixing facility.</p>
+          <a href="mailto:contact@nutrifresheggs.com?subject=Visit%20Hosur%20Farm" style="color: var(--brand-orange); font-weight: 800; text-decoration: none;">Book Visit →</a>
+        </div>
+
+        <div style="background-color: var(--beige-bg); border: 2px solid var(--navy-blue); border-radius: 16px; padding: 25px;">
+          <span style="color: var(--organic-green); font-weight: 800; font-family: var(--font-headings);">HERITAGE PASTURE</span>
+          <h3 style="font-size: 1.8rem; margin: 8px 0; color: var(--navy-blue);">Suregrow Farm #2 (Coimbatore)</h3>
+          <p style="font-size: 0.95rem; color: var(--dark-text); margin-bottom: 12px;">Dedicated outdoor pasture field for heritage layer hens with natural shade trees and herbal forage gardens.</p>
+          <a href="mailto:contact@nutrifresheggs.com?subject=Visit%20Coimbatore%20Farm" style="color: var(--brand-orange); font-weight: 800; text-decoration: none;">Book Visit →</a>
+        </div>
+
+        <div style="background-color: var(--beige-bg); border: 2px solid var(--navy-blue); border-radius: 16px; padding: 25px;">
+          <span style="color: #0b3c5d; font-weight: 800; font-family: var(--font-headings);">PARTNER NETWORK</span>
+          <h3 style="font-size: 1.8rem; margin: 8px 0; color: var(--navy-blue);">Valley Pasture (Bengaluru Rural)</h3>
+          <p style="font-size: 0.95rem; color: var(--dark-text); margin-bottom: 12px;">Partner farmer sanctuary producing daily fresh eggs under NutriFresh strict 100 sq ft/bird guidelines.</p>
+          <a href="./farmer.html" style="color: var(--brand-orange); font-weight: 800; text-decoration: none;">Become a Partner →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="page-section beige" style="text-align: center; border-top: 3px solid var(--navy-blue);">
+    <div class="reveal-slide-up" style="max-width: 750px; margin: 0 auto;">
+      <h2 style="font-size: 3.5rem; margin-bottom: 20px; color: var(--navy-blue);">want to raise hens with us?</h2>
+      <p style="font-size: 1.2rem; margin-bottom: 35px; color: var(--dark-text);">
+        We help farmers transition to ethical free-range poultry with complete setup, Ayurvedic feed supply, and guaranteed egg buyback.
+      </p>
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <a href="./farmer.html" class="btn-pill orange">Become a NutriFresh Farmer</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="btn-pill white">Schedule a Farm Visit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="wave-divider" style="top: -59px; bottom: auto;">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f6a21e"></path>
+      </svg>
+    </div>
+
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo-text" style="text-align: left; font-size: 2.2rem; color: var(--navy-blue);">
+          nutrifresh <span class="logo-sub">eggs</span>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Explore</h4>
+        <a href="./index.html" class="footer-link">Home</a>
+        <a href="./eggs.html" class="footer-link">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="footer-link">Our Farms</a>
+        <a href="./farmer.html" class="footer-link">Become a Farmer</a>
+        <a href="./about.html" class="footer-link">About Us</a>
+        <a href="./blog.html" class="footer-link">Blog</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Support & Contact</h4>
+        <a href="./index.html#faq" class="footer-link">FAQs</a>
+        <a href="./farmer.html" class="footer-link">Become a Partner</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="footer-link">Farm Visits</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Suregrow Farms Pvt. Ltd. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Leaflet Map JS Script -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="./index.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mapElement = document.getElementById('farm-map-view');
+      if (mapElement && typeof L !== 'undefined') {
+        const farms = [
+          {
+            name: "Suregrow Flagship Farm #1",
+            lat: 12.7409,
+            lng: 77.8253,
+            address: "Hosur Pasture Belt, Tamil Nadu",
+            desc: "25-acre RSPCA compliant pasture sanctuary."
+          },
+          {
+            name: "Suregrow Heritage Farm #2",
+            lat: 11.0168,
+            lng: 76.9558,
+            address: "Coimbatore Agricultural Region, Tamil Nadu",
+            desc: "Pasture roaming & herbal feed garden."
+          },
+          {
+            name: "Valley Pasture Partner Farm",
+            lat: 13.1986,
+            lng: 77.7066,
+            address: "Bengaluru Rural District, Karnataka",
+            desc: "Partner pasture farm operating on 100 sq ft/bird."
+          }
+        ];
+
+        const map = L.map('farm-map-view').setView([12.2, 77.2], 7);
+
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+          maxZoom: 18,
+          attribution: '&copy; OpenStreetMap &copy; CARTO'
+        }).addTo(map);
+
+        farms.forEach(farm => {
+          const marker = L.marker([farm.lat, farm.lng]).addTo(map);
+          marker.bindPopup(`
+            <div style="font-family: 'Outfit', sans-serif; padding: 5px;">
+              <h4 style="color: #f6a21e; margin-bottom: 5px; font-size: 1.1rem; text-transform: uppercase;">${farm.name}</h4>
+              <p style="margin-bottom: 5px; font-size: 0.9rem;"><strong>Location:</strong> ${farm.address}</p>
+              <p style="font-size: 0.85rem; color: #555;">${farm.desc}</p>
+            </div>
+          `);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

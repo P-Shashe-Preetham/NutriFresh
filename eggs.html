@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NutriFresh Eggs | Premium Pasture Raised Free Range Eggs</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+  <!-- SVG Scalloped Clip Path for Stamp Button -->
+  <svg style="position: absolute; width: 0; height: 0;" width="0" height="0">
+    <defs>
+      <clipPath id="stamp-clip" clipPathUnits="objectBoundingBox">
+        <path d="M 0,0.15 
+                 C 0.05,0.05 0.1,0.15 0.1,0.15 
+                 C 0.15,0.05 0.2,0.15 0.2,0.15 
+                 C 0.25,0.05 0.3,0.15 0.3,0.15 
+                 C 0.35,0.05 0.4,0.15 0.4,0.15 
+                 C 0.45,0.05 0.5,0.15 0.5,0.15 
+                 C 0.55,0.05 0.6,0.15 0.6,0.15 
+                 C 0.65,0.05 0.7,0.15 0.7,0.15 
+                 C 0.75,0.05 0.8,0.15 0.8,0.15 
+                 C 0.85,0.05 0.9,0.15 0.9,0.15 
+                 C 0.95,0.05 1,0.15 1,0.15 
+                 L 1,0.85 
+                 C 0.95,0.95 0.9,0.85 0.9,0.85 
+                 C 0.85,0.95 0.8,0.85 0.8,0.85 
+                 C 0.75,0.95 0.7,0.85 0.7,0.85 
+                 C 0.65,0.95 0.6,0.85 0.6,0.85 
+                 C 0.55,0.95 0.5,0.85 0.5,0.85 
+                 C 0.45,0.95 0.4,0.85 0.4,0.85 
+                 C 0.35,0.95 0.3,0.85 0.3,0.85 
+                 C 0.25,0.95 0.2,0.85 0.2,0.85 
+                 C 0.15,0.95 0.1,0.85 0.1,0.85 
+                 C 0.05,0.95 0,0.85 0,0.85 
+                 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- Navigation Header -->
+  <header id="main-header">
+    <button class="nav-menu-toggle" id="menu-open-btn" aria-label="Open Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="logo-wrapper">
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+    </div>
+    <a href="./stores.html" class="btn-stamp">get eggs.</a>
+  </header>
+
+  <!-- Fullscreen Navigation Drawer -->
+  <div class="menu-drawer" id="menu-drawer">
+    <div class="menu-header">
+      <button class="menu-close-btn" id="menu-close-btn" aria-label="Close Menu">
+        <span></span>
+        <span></span>
+      </button>
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+      <a href="./stores.html" class="btn-stamp">get eggs.</a>
+    </div>
+
+    <div class="menu-content">
+      <div class="menu-primary-links">
+        <a href="./index.html" class="menu-link">Home</a>
+        <a href="./eggs.html" class="menu-link" style="color: var(--navy-blue);">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="menu-link">Our Farms</a>
+        <a href="./farmer.html" class="menu-link">Become a Farmer</a>
+        <a href="./about.html" class="menu-link">About Us</a>
+        <a href="./blog.html" class="menu-link">Blog</a>
+        <a href="./stores.html" class="menu-link">Store Locator</a>
+      </div>
+      <div class="menu-sub-links">
+        <a href="#nutrition" class="menu-sub-link">Hens Diet & Nutrition</a>
+        <a href="./index.html#faq" class="menu-sub-link">Ayurvedic Care FAQs</a>
+        <a href="./stores.html" class="menu-sub-link">Find Store</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-sub-link">Contact & Visits</a>
+      </div>
+      <div class="menu-contact-col">
+        <h4 class="menu-contact-title">Questions?</h4>
+        <p class="menu-contact-desc">Schedule a farm visit or order direct fresh deliveries!</p>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-email">contact@nutrifresheggs.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="page-hero" style="background: linear-gradient(180deg, rgba(28,28,28,0.7) 0%, rgba(28,28,28,0.4) 100%), url('./assets/egg_cartons.png') center/cover no-repeat;">
+    <div class="page-hero-content reveal-slide-up">
+      <span class="page-hero-tag">The NutriFresh Gold Standard</span>
+      <h1 class="page-hero-title">ethically raised.<br>naturally superior.</h1>
+      <p class="page-hero-subtitle">
+        Produced by free-roaming hens living on 100 sq ft per bird of green pasture, fed a 100% vegetarian diet enriched with 8 Ayurvedic herbs, and never given antibiotics or growth hormones.
+      </p>
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <a href="#varieties" class="btn-pill orange">Explore Varieties</a>
+        <a href="./stores.html" class="btn-pill yellow">Find Near You</a>
+      </div>
+    </div>
+
+    <!-- Organic Wavy Divider -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f9f7f2"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Product Story: What Makes NutriFresh Different -->
+  <section class="page-section beige">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">Truth In Agriculture</span>
+      <h2 class="section-title">why nutrifresh eggs stand apart</h2>
+      <p class="section-desc">In today's market, terms like "free range" are often misused. Here is how genuine NutriFresh pasture-raised eggs compare to standard factory eggs.</p>
+    </div>
+
+    <div class="comparison-grid reveal-slide-up">
+      <!-- Commercial Factory Card -->
+      <div class="comparison-card">
+        <h3 class="comparison-title">Standard Cage / Barn Eggs</h3>
+        <ul class="comparison-list">
+          <li class="comparison-item">
+            <span style="color: #e53935; font-weight: bold;">✕</span>
+            <span>Hens kept in wire cages or overcrowded dark warehouses</span>
+          </li>
+          <li class="comparison-item">
+            <span style="color: #e53935; font-weight: bold;">✕</span>
+            <span>Prophylactic antibiotics and growth hormone feed additives</span>
+          </li>
+          <li class="comparison-item">
+            <span style="color: #e53935; font-weight: bold;">✕</span>
+            <span>Routine painful de-beaking to suppress stress pecking</span>
+          </li>
+          <li class="comparison-item">
+            <span style="color: #e53935; font-weight: bold;">✕</span>
+            <span>Pale yellow, runny yolks from weak industrial diets</span>
+          </li>
+          <li class="comparison-item">
+            <span style="color: #e53935; font-weight: bold;">✕</span>
+            <span>Washed eggs that destroy shell bloom, accelerating bacteria risk</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- NutriFresh Card -->
+      <div class="comparison-card highlight">
+        <span class="comparison-badge">100% Genuine Free Range</span>
+        <h3 class="comparison-title" style="color: var(--brand-orange)">NutriFresh Free Range Eggs</h3>
+        <ul class="comparison-list">
+          <li class="comparison-item">
+            <span style="color: var(--organic-green); font-weight: bold;">✓</span>
+            <span>100 sq ft pasture per bird (RSPCA standard) with sunshine & dust baths</span>
+          </li>
+          <li class="comparison-item">
+            <span style="color: var(--organic-green); font-weight: bold;">✓</span>
+            <span>100% Vegetarian diet enriched with Brahmi, Basil, Turmeric & Neem</span>
+          </li>
+          <li class="comparison-item">
+            <span style="color: var(--organic-green); font-weight: bold;">✓</span>
+            <span>Zero de-beaking — hens retain full beak for natural foraging</span>
+          </li>
+          <li class="comparison-item">
+            <span style="color: var(--organic-green); font-weight: bold;">✓</span>
+            <span>Strong, upright golden-orange yolks packed with natural carotenoids</span>
+          </li>
+          <li class="comparison-item">
+            <span style="color: var(--organic-green); font-weight: bold;">✓</span>
+            <span>Unwashed eggs preserving natural protective bloom coating intact</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Showcase Section -->
+  <section class="products-section" id="varieties">
+    <!-- Basic Package -->
+    <div class="product-column reveal-slide-up">
+      <div class="product-image-container">
+        <svg class="product-image" viewBox="0 0 200 120">
+          <rect x="20" y="30" width="160" height="70" rx="15" fill="#2e7d32" stroke="#ffffff" stroke-width="4"/>
+          <rect x="30" y="20" width="140" height="15" rx="5" fill="#fbc02d" stroke="#2e7d32" stroke-width="4"/>
+          <text x="100" y="70" font-family="Outfit" font-size="14" font-weight="900" fill="#ffffff" text-anchor="middle">BASIC</text>
+        </svg>
+      </div>
+      <h2 class="product-title">Basic Free Range</h2>
+      <div class="product-price">₹90 <span style="font-size: 1rem; color: #fff; font-weight: normal;">/ Pack of 6</span></div>
+      <p class="product-desc">Genuine ethical free range quality. Laid by hens raised humanely in spacious pasture environments.</p>
+      <a href="./stores.html" class="btn-pill white">Find Store</a>
+    </div>
+
+    <!-- Premium Package (Flagship) -->
+    <div class="product-column reveal-slide-up">
+      <div class="product-image-container">
+        <svg class="product-image" viewBox="0 0 200 120">
+          <rect x="20" y="30" width="160" height="70" rx="15" fill="#1c1c1c" stroke="#f6a21e" stroke-width="4"/>
+          <rect x="30" y="20" width="140" height="15" rx="5" fill="#fbc02d" stroke="#f6a21e" stroke-width="4"/>
+          <circle cx="60" cy="65" r="15" fill="#f6a21e" stroke="#ffffff" stroke-width="2"/>
+          <text x="110" y="70" font-family="Outfit" font-size="14" font-weight="900" fill="#fbc02d" text-anchor="middle">PREMIUM</text>
+        </svg>
+      </div>
+      <h2 class="product-title">Premium Free Range</h2>
+      <div class="product-price" style="color: var(--brand-orange)">₹140 <span style="font-size: 1rem; color: #fff; font-weight: normal;">/ Pack of 6</span></div>
+      <p class="product-desc">Our flagship product. Exceptional flavor, dense nutrition, and proud strong upright orange yolks.</p>
+      <a href="./stores.html" class="btn-pill orange">Find Store</a>
+    </div>
+
+    <!-- Classic Package -->
+    <div class="product-column reveal-slide-up">
+      <div class="product-image-container">
+        <svg class="product-image" viewBox="0 0 200 120">
+          <rect x="20" y="30" width="160" height="70" rx="15" fill="#0b3c5d" stroke="#ffffff" stroke-width="4"/>
+          <rect x="30" y="20" width="140" height="15" rx="5" fill="#faede6" stroke="#0b3c5d" stroke-width="4"/>
+          <text x="100" y="70" font-family="Outfit" font-size="14" font-weight="900" fill="#ffffff" text-anchor="middle">CLASSIC</text>
+        </svg>
+      </div>
+      <h2 class="product-title">Classic Free Range</h2>
+      <div class="product-price">₹100 <span style="font-size: 1rem; color: #fff; font-weight: normal;">/ Pack of 6</span></div>
+      <p class="product-desc">Our everyday classic free range selection. Outstanding value and fresh clean farm quality.</p>
+      <a href="./stores.html" class="btn-pill white">Find Store</a>
+    </div>
+  </section>
+
+  <!-- Pulp Package Callout Promo Banner -->
+  <section class="pulp-promo-banner">
+    <div class="pulp-info reveal-slide-up">
+      <span class="pulp-tag">bulk eco tray</span>
+      <h2 class="pulp-title">30-egg pulp package</h2>
+      <div class="pulp-price">₹450 <span style="font-size: 1.2rem; font-weight: normal; color: var(--navy-blue);">/ 30 eggs</span></div>
+      <p class="pulp-desc">
+        Ideal for families, fitness enthusiasts, and home bakers! Thirty fresh, unwashed NutriFresh free-range eggs laid in secure nest boxes and packed directly into a premium recycled pulp tray. Unbeatable freshness and value.
+      </p>
+      <a href="mailto:contact@nutrifresheggs.com" class="btn-pill yellow">Order Bulk Pulp</a>
+    </div>
+    <div class="pulp-image-wrapper reveal-slide-up">
+      <svg class="pulp-svg" viewBox="0 0 300 220">
+        <rect x="15" y="25" width="270" height="175" rx="10" fill="var(--navy-blue)"/>
+        <rect x="10" y="20" width="270" height="175" rx="10" fill="#d7ccc8" stroke="var(--navy-blue)" stroke-width="4"/>
+        <circle cx="45" cy="50" r="16" fill="#fbc02d" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="95" cy="50" r="16" fill="#fbc02d" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="145" cy="50" r="16" fill="#ffe0b2" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="195" cy="50" r="16" fill="#fbc02d" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="245" cy="50" r="16" fill="#ffe0b2" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="45" cy="95" r="16" fill="#ffe0b2" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="95" cy="95" r="16" fill="#fbc02d" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="145" cy="95" r="16" fill="#fbc02d" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="195" cy="95" r="16" fill="#ffe0b2" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="245" cy="95" r="16" fill="#fbc02d" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="45" cy="140" r="16" fill="#fbc02d" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="95" cy="140" r="16" fill="#ffe0b2" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="145" cy="140" r="16" fill="#fbc02d" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="195" cy="140" r="16" fill="#ffe0b2" stroke="var(--navy-blue)" stroke-width="3"/>
+        <circle cx="245" cy="140" r="16" fill="#fbc02d" stroke="var(--navy-blue)" stroke-width="3"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Yolk Spectrum Interactive Section -->
+  <section class="yolk-section">
+    <span class="yolk-section-hashtag">#stronguprightorangeyolk</span>
+    <h2 class="yolk-section-title reveal-slide-up">the yolk color spectrum</h2>
+    <p class="yolk-section-subtitle reveal-slide-up">Compare factory caged yolks vs NutriFresh pasture-raised yolks.</p>
+
+    <div class="scale-container reveal-slide-up">
+      <div class="scale-line"></div>
+      <div class="scale-nodes">
+        <div class="scale-node-wrapper" data-val="4">
+          <div class="scale-node">4</div>
+          <span class="scale-node-label">Factory Caged</span>
+        </div>
+        <div class="scale-node-wrapper" data-val="6">
+          <div class="scale-node">6</div>
+          <span class="scale-node-label"></span>
+        </div>
+        <div class="scale-node-wrapper" data-val="7">
+          <div class="scale-node">7</div>
+          <span class="scale-node-label"></span>
+        </div>
+        <div class="scale-node-wrapper" data-val="8">
+          <div class="scale-node">8</div>
+          <span class="scale-node-label"></span>
+        </div>
+        <div class="scale-node-wrapper" data-val="9">
+          <div class="scale-node">9</div>
+          <span class="scale-node-label"></span>
+        </div>
+        <div class="scale-node-wrapper" data-val="10">
+          <div class="scale-node">10</div>
+          <span class="scale-node-label"></span>
+        </div>
+        <div class="scale-node-wrapper active" data-val="11">
+          <div class="scale-node">11</div>
+          <span class="scale-node-label">Nutrifresh Premium</span>
+        </div>
+        <div class="scale-node-wrapper" data-val="13">
+          <div class="scale-node">13</div>
+          <span class="scale-node-label">Nutrifresh Heritage</span>
+        </div>
+      </div>
+
+      <div class="yolk-bracket">
+        <div class="bracket-line"></div>
+        <span class="bracket-text">Nutrifresh Quality</span>
+      </div>
+    </div>
+
+    <div class="reveal-slide-up" style="display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap;">
+      <svg class="scale-yolk-visual" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="46" fill="#fff" stroke="#1c1c1c" stroke-width="4"/>
+        <circle id="yolk-color-target" cx="50" cy="50" r="30" fill="#ff7200"/>
+      </svg>
+      <div style="text-align: left; max-width: 450px;">
+        <h4 id="yolk-desc-title" style="font-size: 1.5rem; text-transform: uppercase;">Yellow Carton Yolks</h4>
+        <p id="yolk-desc-text" style="color: rgba(255, 255, 255, 0.8);">Vibrant rich orange yolk, indicating pasture-raised premium quality, herbal diets, and humane care.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nutrition & Health Section -->
+  <section class="page-section dark" id="nutrition">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">Pure Fuel</span>
+      <h2 class="section-title">essential nutrition profile</h2>
+      <p class="section-desc">Rich in bioavailable protein, anti-stress vitamins, and natural carotenoids.</p>
+    </div>
+
+    <div class="nutrition-grid reveal-slide-up">
+      <div class="stat-card">
+        <div class="stat-number" data-count="6.3" data-float="true" data-suffix="g">0g</div>
+        <div class="stat-label">Bioavailable Protein</div>
+        <div class="stat-desc">Complete amino acid profile for muscle recovery and metabolic strength.</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-number" data-count="3" data-suffix="x">0x</div>
+        <div class="stat-label">Higher Vitamin E</div>
+        <div class="stat-desc">300% more natural vitamin E antioxidants than factory caged eggs.</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-number" data-count="84" data-suffix=" Kcal">0 Kcal</div>
+        <div class="stat-label">Low Calorie Density</div>
+        <div class="stat-desc">Under 4% of daily recommended intake. Does not produce body heat in summer!</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-number" data-count="100" data-suffix="%">0%</div>
+        <div class="stat-label">Infertile & Vegetarian</div>
+        <div class="stat-desc">Zero developing embryo. Infertile table eggs suitable for vegetarian diets.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Freshness / Quality Farm-to-Consumer Process -->
+  <section class="page-section white">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">Uncompromising Care</span>
+      <h2 class="section-title">from farm nest to your kitchen</h2>
+      <p class="section-desc">How our gentle, natural process delivers pristine freshness every day.</p>
+    </div>
+
+    <div class="process-grid reveal-slide-up">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <h3 class="step-title">Nest Box Privacy</h3>
+        <p class="step-desc">Hens lay in clean, secluded wooden nest boxes in sheltered barns, preventing dirt contact.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <h3 class="step-title">Bloom Protection</h3>
+        <p class="step-desc">We do not wash our eggs. The natural protective bloom coating stays intact, sealing pores against bacteria.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <h3 class="step-title">Hand Inspection</h3>
+        <p class="step-desc">Every single egg is individually inspected for shell weight, clarity, and structural integrity.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <h3 class="step-title">Eco Pulp Packing</h3>
+        <p class="step-desc">Packed pointed-end down in breathable pulp cartons for optimal air flow and fresh transit.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="page-section beige" style="text-align: center; border-top: 3px solid var(--navy-blue);">
+    <div class="reveal-slide-up" style="max-width: 700px; margin: 0 auto;">
+      <h2 style="font-size: 3.5rem; margin-bottom: 20px; color: var(--navy-blue);">taste the difference today.</h2>
+      <p style="font-size: 1.2rem; margin-bottom: 35px; color: var(--dark-text);">
+        Find NutriFresh free range eggs in premium supermarkets or visit our sustainable farms.
+      </p>
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <a href="./stores.html" class="btn-pill orange">Find Nearest Store</a>
+        <a href="./farms.html" class="btn-pill green">Explore Our Farms</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="wave-divider" style="top: -59px; bottom: auto;">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f6a21e"></path>
+      </svg>
+    </div>
+
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo-text" style="text-align: left; font-size: 2.2rem; color: var(--navy-blue);">
+          nutrifresh <span class="logo-sub">eggs</span>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Explore</h4>
+        <a href="./index.html" class="footer-link">Home</a>
+        <a href="./eggs.html" class="footer-link">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="footer-link">Our Farms</a>
+        <a href="./farmer.html" class="footer-link">Become a Farmer</a>
+        <a href="./about.html" class="footer-link">About Us</a>
+        <a href="./blog.html" class="footer-link">Blog</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Support & Contact</h4>
+        <a href="./index.html#faq" class="footer-link">FAQs</a>
+        <a href="./farmer.html" class="footer-link">Become a Partner</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="footer-link">Farm Visits</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Suregrow Farms Pvt. Ltd. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

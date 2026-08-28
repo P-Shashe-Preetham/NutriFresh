@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Suregrow Farms & NutriFresh</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+  <!-- SVG Scalloped Clip Path for Stamp Button -->
+  <svg style="position: absolute; width: 0; height: 0;" width="0" height="0">
+    <defs>
+      <clipPath id="stamp-clip" clipPathUnits="objectBoundingBox">
+        <path d="M 0,0.15 
+                 C 0.05,0.05 0.1,0.15 0.1,0.15 
+                 C 0.15,0.05 0.2,0.15 0.2,0.15 
+                 C 0.25,0.05 0.3,0.15 0.3,0.15 
+                 C 0.35,0.05 0.4,0.15 0.4,0.15 
+                 C 0.45,0.05 0.5,0.15 0.5,0.15 
+                 C 0.55,0.05 0.6,0.15 0.6,0.15 
+                 C 0.65,0.05 0.7,0.15 0.7,0.15 
+                 C 0.75,0.05 0.8,0.15 0.8,0.15 
+                 C 0.85,0.05 0.9,0.15 0.9,0.15 
+                 C 0.95,0.05 1,0.15 1,0.15 
+                 L 1,0.85 
+                 C 0.95,0.95 0.9,0.85 0.9,0.85 
+                 C 0.85,0.95 0.8,0.85 0.8,0.85 
+                 C 0.75,0.95 0.7,0.85 0.7,0.85 
+                 C 0.65,0.95 0.6,0.85 0.6,0.85 
+                 C 0.55,0.95 0.5,0.85 0.5,0.85 
+                 C 0.45,0.95 0.4,0.85 0.4,0.85 
+                 C 0.35,0.95 0.3,0.85 0.3,0.85 
+                 C 0.25,0.95 0.2,0.85 0.2,0.85 
+                 C 0.15,0.95 0.1,0.85 0.1,0.85 
+                 C 0.05,0.95 0,0.85 0,0.85 
+                 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- Navigation Header -->
+  <header id="main-header">
+    <button class="nav-menu-toggle" id="menu-open-btn" aria-label="Open Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="logo-wrapper">
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+    </div>
+    <a href="./stores.html" class="btn-stamp">get eggs.</a>
+  </header>
+
+  <!-- Fullscreen Navigation Drawer -->
+  <div class="menu-drawer" id="menu-drawer">
+    <div class="menu-header">
+      <button class="menu-close-btn" id="menu-close-btn" aria-label="Close Menu">
+        <span></span>
+        <span></span>
+      </button>
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+      <a href="./stores.html" class="btn-stamp">get eggs.</a>
+    </div>
+
+    <div class="menu-content">
+      <div class="menu-primary-links">
+        <a href="./index.html" class="menu-link">Home</a>
+        <a href="./eggs.html" class="menu-link">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="menu-link">Our Farms</a>
+        <a href="./farmer.html" class="menu-link">Become a Farmer</a>
+        <a href="./about.html" class="menu-link" style="color: var(--navy-blue);">About Us</a>
+        <a href="./blog.html" class="menu-link">Blog</a>
+        <a href="./stores.html" class="menu-link">Store Locator</a>
+      </div>
+      <div class="menu-sub-links">
+        <a href="#our-story" class="menu-sub-link">Our Story (Est. 2015)</a>
+        <a href="#mission-values" class="menu-sub-link">Mission & Values</a>
+        <a href="#our-people" class="menu-sub-link">Our People</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-sub-link">Contact Founders</a>
+      </div>
+      <div class="menu-contact-col">
+        <h4 class="menu-contact-title">Connect With Us</h4>
+        <p class="menu-contact-desc">Suregrow Farms Pvt. Ltd.</p>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-email">contact@nutrifresheggs.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="page-hero" style="background: linear-gradient(180deg, rgba(28,28,28,0.75) 0%, rgba(46,125,50,0.5) 100%), url('./assets/hero.png') center/cover no-repeat;">
+    <div class="page-hero-content reveal-slide-up">
+      <span class="page-hero-tag">Suregrow Farms Pvt. Ltd. (Est. 2015)</span>
+      <h1 class="page-hero-title">farming with integrity.<br>transparent & ethical.</h1>
+      <p class="page-hero-subtitle">
+        We started NutriFresh to challenge industry misconceptions and restore genuine animal welfare, natural Ayurvedic care, and pasture-raised purity to Indian agriculture.
+      </p>
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <a href="#our-story" class="btn-pill green">Read Our Story</a>
+        <a href="./farms.html" class="btn-pill yellow">Explore Our Farms</a>
+      </div>
+    </div>
+
+    <!-- Organic Bottom Wavy Divider -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f9f7f2"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Our Story Section -->
+  <section class="info-section" id="our-story">
+    <div class="info-content reveal-slide-up">
+      <span style="font-family: var(--font-headings); font-weight: 800; color: var(--brand-orange); text-transform: uppercase;">Est. 2015</span>
+      <h2 class="info-title">the nutrifresh story.</h2>
+      <p class="info-desc">
+        Suregrow Farms Pvt. Ltd. was founded with a single uncompromising commitment: responsible, sustainable, and transparent poultry farming.
+      </p>
+      <p class="info-desc" style="font-size: 1rem; opacity: 0.85;">
+        In today's market, terms like "Free Range" and "Organic" are frequently used loosely to sell battery-caged industrial eggs. We set out to build a true sanctuary model: hens roaming freely on <strong>100 sq ft per bird</strong>, dust-bathing under shade trees, eating Ayurvedic medicinal herbs like Brahmi and Turmeric, and laying pristine infertile eggs with natural bloom preserved intact.
+      </p>
+      <a href="./farms.html" class="btn-pill green">See Our Farms</a>
+    </div>
+
+    <!-- Collage Wrapper -->
+    <div class="collage-wrapper reveal-slide-up">
+      <div class="collage-bg-blob"></div>
+      <div class="collage-dot-grid"></div>
+      
+      <div class="collage-item-1">
+        <div class="collage-offset" style="background-color: var(--organic-green);"></div>
+        <img class="collage-image" src="./assets/hen_pasture.png" alt="NutriFresh free range hen pasture">
+      </div>
+
+      <div class="collage-item-2">
+        <div class="collage-offset" style="background-color: var(--brand-orange);"></div>
+        <img class="collage-image" src="./assets/farmer_portrait.png" alt="Suregrow Farms poultry caretakers">
+      </div>
+
+      <img class="collage-item-floating" src="./assets/egg_cartons.png" alt="Natural pasture raised egg cartons">
+    </div>
+  </section>
+
+  <!-- Mission, Vision & Core Values -->
+  <section class="page-section white" id="mission-values">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">Our Guiding Principles</span>
+      <h2 class="section-title">mission, vision & values</h2>
+      <p class="section-desc">The non-negotiable principles that drive everything we do at Suregrow Farms.</p>
+    </div>
+
+    <div class="values-grid-layout reveal-slide-up">
+      <div class="value-card-box">
+        <span class="value-card-icon">🎯</span>
+        <h3 class="value-card-title">Our Mission</h3>
+        <p class="value-card-text">To deliver standard-setting pasture-raised free range eggs while advancing animal welfare and supporting local farm communities.</p>
+      </div>
+
+      <div class="value-card-box">
+        <span class="value-card-icon">🌿</span>
+        <h3 class="value-card-title">Ayurvedic Science</h3>
+        <p class="value-card-text">Enriching hen diets with Brahmi, Basil, Sweet Flag, Turmeric, Nilavembu, Neem, and Aloevera to boost natural immunity without antibiotics.</p>
+      </div>
+
+      <div class="value-card-box">
+        <span class="value-card-icon">🐓</span>
+        <h3 class="value-card-title">Animal Well-Being</h3>
+        <p class="value-card-text">100 sq ft pasture space per bird, zero de-beaking, airy night shelters with wooden perches, and natural socialization.</p>
+      </div>
+
+      <div class="value-card-box">
+        <span class="value-card-icon">🔍</span>
+        <h3 class="value-card-title">Full Transparency</h3>
+        <p class="value-card-text">Open doors policy. We welcome farm visits for loyal customers to see our entire egg production process firsthand.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our People Section -->
+  <section class="page-section beige" id="our-people">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">The People Behind The Brand</span>
+      <h2 class="section-title">meet our poultry caretakers</h2>
+      <p class="section-desc">Dedicated agronomists, veterinarians, and farm managers working daily for flock health.</p>
+    </div>
+
+    <div class="team-grid-layout reveal-slide-up">
+      <div class="team-card-box">
+        <div class="team-avatar-frame">
+          <img src="./assets/farmer_portrait.png" alt="Suregrow Founders" class="team-avatar-img">
+        </div>
+        <h3 class="team-name-text">Suregrow Founders</h3>
+        <div class="team-role-text">Ethical Agriculture Pioneers</div>
+        <p style="font-size: 0.95rem; color: var(--dark-text);">Pioneered genuine free-range RSPCA standard poultry farming in South India since 2015.</p>
+      </div>
+
+      <div class="team-card-box">
+        <div class="team-avatar-frame">
+          <img src="./assets/herbal_feed.png" alt="Ayurvedic Nutrition Team" class="team-avatar-img">
+        </div>
+        <h3 class="team-name-text">Ayurvedic Feed Team</h3>
+        <div class="team-role-text">Herbal Nutrition Specialists</div>
+        <p style="font-size: 0.95rem; color: var(--dark-text);">Formulating 100% vegetarian whole grain diets enriched with 8 therapeutic medicinal herbs.</p>
+      </div>
+
+      <div class="team-card-box">
+        <div class="team-avatar-frame">
+          <img src="./assets/hen_pasture.png" alt="Pasture Field Officers" class="team-avatar-img">
+        </div>
+        <h3 class="team-name-text">Field Caretakers</h3>
+        <div class="team-role-text">Pasture & Hen Welfare</div>
+        <p style="font-size: 0.95rem; color: var(--dark-text);">Monitoring flock health, rotating green pasture fields, and collecting nest box eggs daily.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="wave-divider" style="top: -59px; bottom: auto;">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f6a21e"></path>
+      </svg>
+    </div>
+
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo-text" style="text-align: left; font-size: 2.2rem; color: var(--navy-blue);">
+          nutrifresh <span class="logo-sub">eggs</span>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Explore</h4>
+        <a href="./index.html" class="footer-link">Home</a>
+        <a href="./eggs.html" class="footer-link">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="footer-link">Our Farms</a>
+        <a href="./farmer.html" class="footer-link">Become a Farmer</a>
+        <a href="./about.html" class="footer-link">About Us</a>
+        <a href="./blog.html" class="footer-link">Blog</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Support & Contact</h4>
+        <a href="./index.html#faq" class="footer-link">FAQs</a>
+        <a href="./farmer.html" class="footer-link">Become a Partner</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="footer-link">Farm Visits</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Suregrow Farms Pvt. Ltd. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

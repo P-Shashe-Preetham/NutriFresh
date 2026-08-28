@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store Locator | Find NutriFresh Pasture Raised Eggs Near You</title>
+  <link rel="stylesheet" href="./index.css">
+  <!-- Leaflet CSS for Branded Interactive Map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+  <!-- SVG Scalloped Clip Path for Stamp Button -->
+  <svg style="position: absolute; width: 0; height: 0;" width="0" height="0">
+    <defs>
+      <clipPath id="stamp-clip" clipPathUnits="objectBoundingBox">
+        <path d="M 0,0.15 
+                 C 0.05,0.05 0.1,0.15 0.1,0.15 
+                 C 0.15,0.05 0.2,0.15 0.2,0.15 
+                 C 0.25,0.05 0.3,0.15 0.3,0.15 
+                 C 0.35,0.05 0.4,0.15 0.4,0.15 
+                 C 0.45,0.05 0.5,0.15 0.5,0.15 
+                 C 0.55,0.05 0.6,0.15 0.6,0.15 
+                 C 0.65,0.05 0.7,0.15 0.7,0.15 
+                 C 0.75,0.05 0.8,0.15 0.8,0.15 
+                 C 0.85,0.05 0.9,0.15 0.9,0.15 
+                 C 0.95,0.05 1,0.15 1,0.15 
+                 L 1,0.85 
+                 C 0.95,0.95 0.9,0.85 0.9,0.85 
+                 C 0.85,0.95 0.8,0.85 0.8,0.85 
+                 C 0.75,0.95 0.7,0.85 0.7,0.85 
+                 C 0.65,0.95 0.6,0.85 0.6,0.85 
+                 C 0.55,0.95 0.5,0.85 0.5,0.85 
+                 C 0.45,0.95 0.4,0.85 0.4,0.85 
+                 C 0.35,0.95 0.3,0.85 0.3,0.85 
+                 C 0.25,0.95 0.2,0.85 0.2,0.85 
+                 C 0.15,0.95 0.1,0.85 0.1,0.85 
+                 C 0.05,0.95 0,0.85 0,0.85 
+                 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- Navigation Header -->
+  <header id="main-header">
+    <button class="nav-menu-toggle" id="menu-open-btn" aria-label="Open Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="logo-wrapper">
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+    </div>
+    <a href="./stores.html" class="btn-stamp">get eggs.</a>
+  </header>
+
+  <!-- Fullscreen Navigation Drawer -->
+  <div class="menu-drawer" id="menu-drawer">
+    <div class="menu-header">
+      <button class="menu-close-btn" id="menu-close-btn" aria-label="Close Menu">
+        <span></span>
+        <span></span>
+      </button>
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+      <a href="./stores.html" class="btn-stamp">get eggs.</a>
+    </div>
+
+    <div class="menu-content">
+      <div class="menu-primary-links">
+        <a href="./index.html" class="menu-link">Home</a>
+        <a href="./eggs.html" class="menu-link">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="menu-link">Our Farms</a>
+        <a href="./farmer.html" class="menu-link">Become a Farmer</a>
+        <a href="./about.html" class="menu-link">About Us</a>
+        <a href="./blog.html" class="menu-link">Blog</a>
+        <a href="./stores.html" class="menu-link" style="color: var(--navy-blue);">Store Locator</a>
+      </div>
+      <div class="menu-sub-links">
+        <a href="#store-map-section" class="menu-sub-link">Search Retail Stores</a>
+        <a href="#quick-commerce" class="menu-sub-link">Quick Delivery Partners</a>
+        <a href="./eggs.html" class="menu-sub-link">View Egg Varieties</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-sub-link">Store Stock Request</a>
+      </div>
+      <div class="menu-contact-col">
+        <h4 class="menu-contact-title">Retail Enquiries</h4>
+        <p class="menu-contact-desc">Want to stock NutriFresh in your retail store?</p>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-email">contact@nutrifresheggs.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="page-hero" style="background: linear-gradient(180deg, rgba(28,28,28,0.75) 0%, rgba(246,162,30,0.5) 100%), url('./assets/egg_cartons.png') center/cover no-repeat;">
+    <div class="page-hero-content reveal-slide-up">
+      <span class="page-hero-tag">NutriFresh Near You</span>
+      <h1 class="page-hero-title">find fresh eggs<br>in your neighborhood.</h1>
+      <p class="page-hero-subtitle">
+        NutriFresh pasture-raised eggs are stocked daily at leading gourmet supermarkets, organic stores, and quick-commerce delivery apps across South India.
+      </p>
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <a href="#store-map-section" class="btn-pill orange">Find Retail Stores</a>
+        <a href="#quick-commerce" class="btn-pill yellow">Order 10-Min Delivery</a>
+      </div>
+    </div>
+
+    <!-- Organic Bottom Wavy Divider -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f9f7f2"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Store Search Controls & Interactive Map Section -->
+  <section class="page-section beige" id="store-map-section">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">Interactive Map</span>
+      <h2 class="section-title">locate retail partners</h2>
+      <p class="section-desc">Search by area, PIN code, or city to find stores stocking NutriFresh eggs today.</p>
+    </div>
+
+    <!-- Search Controls -->
+    <div class="store-controls reveal-slide-up">
+      <div class="search-input-wrapper">
+        <input type="text" id="store-search-field" class="store-search-input" placeholder="🔍 Search area, PIN code, or city (e.g. Indiranagar, Hosur, Chennai)...">
+      </div>
+      <select id="store-type-select" class="store-filter-select">
+        <option value="all">All Outlets</option>
+        <option value="organic">Gourmet & Organic Stores</option>
+        <option value="supermarket">Supermarkets</option>
+        <option value="hypermarket">Hypermarkets</option>
+      </select>
+    </div>
+
+    <!-- Map & Store List Layout Grid -->
+    <div class="store-layout-grid reveal-slide-up">
+      <!-- Store Cards Scrollable Column -->
+      <div class="store-list-scroll" id="store-cards-list">
+        <!-- Store 1 -->
+        <div class="store-card-item active" data-lat="12.9716" data-lng="77.6412" data-city="bengaluru" data-type="organic" data-name="Nature Basket Indiranagar">
+          <div class="store-header-row">
+            <h3 class="store-name-text">Nature's Basket — Indiranagar</h3>
+            <span class="store-status-pill">In Stock</span>
+          </div>
+          <p class="store-address-text">100 Feet Road, Indiranagar, Bengaluru, Karnataka 560038</p>
+          <div class="store-meta-info">
+            <span>📦 Basic, Classic, Premium</span>
+            <span>📞 +91 80 2520 1122</span>
+          </div>
+        </div>
+
+        <!-- Store 2 -->
+        <div class="store-card-item" data-lat="12.9352" data-lng="77.6245" data-city="bengaluru" data-type="organic" data-name="Organic World Koramangala">
+          <div class="store-header-row">
+            <h3 class="store-name-text">The Organic World — Koramangala</h3>
+            <span class="store-status-pill">In Stock</span>
+          </div>
+          <p class="store-address-text">80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034</p>
+          <div class="store-meta-info">
+            <span>📦 Premium, 30-Egg Pulp</span>
+            <span>📞 +91 80 4112 3344</span>
+          </div>
+        </div>
+
+        <!-- Store 3 -->
+        <div class="store-card-item" data-lat="13.0827" data-lng="80.2707" data-city="chennai" data-type="supermarket" data-name="Foodhall Anna Nagar">
+          <div class="store-header-row">
+            <h3 class="store-name-text">Foodhall Gourmet — Anna Nagar</h3>
+            <span class="store-status-pill">In Stock</span>
+          </div>
+          <p class="store-address-text">2nd Avenue, Anna Nagar, Chennai, Tamil Nadu 600040</p>
+          <div class="store-meta-info">
+            <span>📦 Basic, Classic, Premium</span>
+            <span>📞 +91 44 2621 5566</span>
+          </div>
+        </div>
+
+        <!-- Store 4 -->
+        <div class="store-card-item" data-lat="12.7409" data-lng="77.8253" data-city="hosur" data-type="supermarket" data-name="Suregrow Outlet Hosur">
+          <div class="store-header-row">
+            <h3 class="store-name-text">Suregrow Fresh Outlet — Hosur</h3>
+            <span class="store-status-pill">Direct Fresh</span>
+          </div>
+          <p class="store-address-text">Main Farm Road, Hosur, Tamil Nadu 635109</p>
+          <div class="store-meta-info">
+            <span>📦 All Varieties & Bulk Trays</span>
+            <span>📞 +91 4344 223344</span>
+          </div>
+        </div>
+
+        <!-- Store 5 -->
+        <div class="store-card-item" data-lat="11.0168" data-lng="76.9558" data-city="coimbatore" data-type="organic" data-name="Bio Basket Coimbatore">
+          <div class="store-header-row">
+            <h3 class="store-name-text">Bio Basket Organic — RS Puram</h3>
+            <span class="store-status-pill">In Stock</span>
+          </div>
+          <p class="store-address-text">DB Road, RS Puram, Coimbatore, Tamil Nadu 641002</p>
+          <div class="store-meta-info">
+            <span>📦 Classic, Premium</span>
+            <span>📞 +91 422 254 7788</span>
+          </div>
+        </div>
+
+        <!-- Store 6 -->
+        <div class="store-card-item" data-lat="17.4065" data-lng="78.4772" data-city="hyderabad" data-type="hypermarket" data-name="Ratnadeep Supermarket Jubilee Hills">
+          <div class="store-header-row">
+            <h3 class="store-name-text">Ratnadeep Select — Jubilee Hills</h3>
+            <span class="store-status-pill">In Stock</span>
+          </div>
+          <p class="store-address-text">Road No. 36, Jubilee Hills, Hyderabad, Telangana 500033</p>
+          <div class="store-meta-info">
+            <span>📦 Basic, Classic, Premium</span>
+            <span>📞 +91 40 2355 9900</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map View Frame Right Column -->
+      <div class="map-card-frame">
+        <div id="store-map-view" class="map-container-box"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Commerce Direct Delivery Partners -->
+  <section class="page-section white" id="quick-commerce">
+    <div class="section-header reveal-slide-up">
+      <span class="section-tag">Instant Delivery</span>
+      <h2 class="section-title">order online in 10 minutes</h2>
+      <p class="section-desc">Get fresh NutriFresh eggs delivered right to your doorstep via leading quick-commerce partners.</p>
+    </div>
+
+    <div class="delivery-grid reveal-slide-up">
+      <div class="delivery-badge">
+        <span style="font-size: 1.5rem;">⚡</span> Blinkit
+      </div>
+      <div class="delivery-badge">
+        <span style="font-size: 1.5rem;">🛵</span> Swiggy Instamart
+      </div>
+      <div class="delivery-badge">
+        <span style="font-size: 1.5rem;">🚀</span> Zepto
+      </div>
+      <div class="delivery-badge">
+        <span style="font-size: 1.5rem;">🛒</span> BigBasket
+      </div>
+      <div class="delivery-badge">
+        <span style="font-size: 1.5rem;">🥗</span> Nature's Basket
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Request Store Stock Banner -->
+  <section class="page-section beige" style="text-align: center; border-top: 3px solid var(--navy-blue);">
+    <div class="reveal-slide-up" style="max-width: 750px; margin: 0 auto;">
+      <h2 style="font-size: 3.5rem; margin-bottom: 20px; color: var(--navy-blue);">don't see your local store?</h2>
+      <p style="font-size: 1.2rem; margin-bottom: 35px; color: var(--dark-text);">
+        Let us know where you shop! We'll reach out to your local grocery store or supermarket to make NutriFresh eggs available near you.
+      </p>
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <a href="mailto:contact@nutrifresheggs.com?subject=Store%20Stock%20Request" class="btn-pill orange">Request a Store Location</a>
+        <a href="./eggs.html" class="btn-pill green">View Egg Varieties</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="wave-divider" style="top: -59px; bottom: auto;">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f6a21e"></path>
+      </svg>
+    </div>
+
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo-text" style="text-align: left; font-size: 2.2rem; color: var(--navy-blue);">
+          nutrifresh <span class="logo-sub">eggs</span>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Explore</h4>
+        <a href="./index.html" class="footer-link">Home</a>
+        <a href="./eggs.html" class="footer-link">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="footer-link">Our Farms</a>
+        <a href="./farmer.html" class="footer-link">Become a Farmer</a>
+        <a href="./about.html" class="footer-link">About Us</a>
+        <a href="./blog.html" class="footer-link">Blog</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Support & Contact</h4>
+        <a href="./index.html#faq" class="footer-link">FAQs</a>
+        <a href="./farmer.html" class="footer-link">Become a Partner</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="footer-link">Farm Visits</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Suregrow Farms Pvt. Ltd. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Leaflet Map JS Script -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="./index.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mapElement = document.getElementById('store-map-view');
+      const storeCards = document.querySelectorAll('.store-card-item');
+      const searchField = document.getElementById('store-search-field');
+      const typeSelect = document.getElementById('store-type-select');
+
+      if (mapElement && typeof L !== 'undefined') {
+        const map = L.map('store-map-view').setView([12.9716, 77.6412], 9);
+
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+          maxZoom: 18,
+          attribution: '&copy; OpenStreetMap &copy; CARTO'
+        }).addTo(map);
+
+        const markers = [];
+
+        storeCards.forEach(card => {
+          const lat = parseFloat(card.getAttribute('data-lat'));
+          const lng = parseFloat(card.getAttribute('data-lng'));
+          const name = card.getAttribute('data-name');
+          const address = card.querySelector('.store-address-text').textContent;
+
+          const marker = L.marker([lat, lng]).addTo(map);
+          marker.bindPopup(`
+            <div style="font-family: 'Outfit', sans-serif; padding: 5px;">
+              <h4 style="color: #f6a21e; margin-bottom: 5px; font-size: 1.1rem; text-transform: uppercase;">${name}</h4>
+              <p style="margin-bottom: 5px; font-size: 0.85rem;">${address}</p>
+            </div>
+          `);
+
+          markers.push({ card, marker, lat, lng, name, address });
+
+          card.addEventListener('click', () => {
+            storeCards.forEach(c => c.classList.remove('active'));
+            card.classList.add('active');
+            map.flyTo([lat, lng], 13, { duration: 1.5 });
+            marker.openPopup();
+          });
+        });
+
+        // Interactive Live Search & Filter Logic
+        function filterStores() {
+          const query = searchField ? searchField.value.toLowerCase().trim() : '';
+          const type = typeSelect ? typeSelect.value : 'all';
+
+          storeCards.forEach(card => {
+            const cardText = card.textContent.toLowerCase();
+            const cardType = card.getAttribute('data-type');
+
+            const matchesQuery = !query || cardText.includes(query);
+            const matchesType = (type === 'all') || (cardType === type);
+
+            if (matchesQuery && matchesType) {
+              card.style.display = 'block';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        }
+
+        if (searchField) searchField.addEventListener('input', filterStores);
+        if (typeSelect) typeSelect.addEventListener('change', filterStores);
+      }
+    });
+  </script>
+</body>
+</html>

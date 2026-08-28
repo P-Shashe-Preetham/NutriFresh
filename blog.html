@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NutriFresh Journal | Stories from Farm & Kitchen</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+  <!-- SVG Scalloped Clip Path for Stamp Button -->
+  <svg style="position: absolute; width: 0; height: 0;" width="0" height="0">
+    <defs>
+      <clipPath id="stamp-clip" clipPathUnits="objectBoundingBox">
+        <path d="M 0,0.15 
+                 C 0.05,0.05 0.1,0.15 0.1,0.15 
+                 C 0.15,0.05 0.2,0.15 0.2,0.15 
+                 C 0.25,0.05 0.3,0.15 0.3,0.15 
+                 C 0.35,0.05 0.4,0.15 0.4,0.15 
+                 C 0.45,0.05 0.5,0.15 0.5,0.15 
+                 C 0.55,0.05 0.6,0.15 0.6,0.15 
+                 C 0.65,0.05 0.7,0.15 0.7,0.15 
+                 C 0.75,0.05 0.8,0.15 0.8,0.15 
+                 C 0.85,0.05 0.9,0.15 0.9,0.15 
+                 C 0.95,0.05 1,0.15 1,0.15 
+                 L 1,0.85 
+                 C 0.95,0.95 0.9,0.85 0.9,0.85 
+                 C 0.85,0.95 0.8,0.85 0.8,0.85 
+                 C 0.75,0.95 0.7,0.85 0.7,0.85 
+                 C 0.65,0.95 0.6,0.85 0.6,0.85 
+                 C 0.55,0.95 0.5,0.85 0.5,0.85 
+                 C 0.45,0.95 0.4,0.85 0.4,0.85 
+                 C 0.35,0.95 0.3,0.85 0.3,0.85 
+                 C 0.25,0.95 0.2,0.85 0.2,0.85 
+                 C 0.15,0.95 0.1,0.85 0.1,0.85 
+                 C 0.05,0.95 0,0.85 0,0.85 
+                 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- Navigation Header -->
+  <header id="main-header">
+    <button class="nav-menu-toggle" id="menu-open-btn" aria-label="Open Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="logo-wrapper">
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+    </div>
+    <a href="./stores.html" class="btn-stamp">get eggs.</a>
+  </header>
+
+  <!-- Fullscreen Navigation Drawer -->
+  <div class="menu-drawer" id="menu-drawer">
+    <div class="menu-header">
+      <button class="menu-close-btn" id="menu-close-btn" aria-label="Close Menu">
+        <span></span>
+        <span></span>
+      </button>
+      <a href="./index.html" class="logo-text" style="text-decoration: none; color: inherit;">
+        nutrifresh <span class="logo-sub">eggs</span>
+      </a>
+      <a href="./stores.html" class="btn-stamp">get eggs.</a>
+    </div>
+
+    <div class="menu-content">
+      <div class="menu-primary-links">
+        <a href="./index.html" class="menu-link">Home</a>
+        <a href="./eggs.html" class="menu-link">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="menu-link">Our Farms</a>
+        <a href="./farmer.html" class="menu-link">Become a Farmer</a>
+        <a href="./about.html" class="menu-link">About Us</a>
+        <a href="./blog.html" class="menu-link" style="color: var(--navy-blue);">Blog</a>
+        <a href="./stores.html" class="menu-link">Store Locator</a>
+      </div>
+      <div class="menu-sub-links">
+        <a href="#featured" class="menu-sub-link">Featured Story</a>
+        <a href="#articles" class="menu-sub-link">All Articles</a>
+        <a href="./stores.html" class="menu-sub-link">Find Nearest Store</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-sub-link">Editorial Contact</a>
+      </div>
+      <div class="menu-contact-col">
+        <h4 class="menu-contact-title">NutriFresh Journal</h4>
+        <p class="menu-contact-desc">Insights on agriculture, nutrition & ethical farming.</p>
+        <a href="mailto:contact@nutrifresheggs.com" class="menu-email">contact@nutrifresheggs.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="page-hero" style="background: linear-gradient(180deg, rgba(28,28,28,0.75) 0%, rgba(246,162,30,0.5) 100%), url('./assets/blog_yolk_dish.png') center/cover no-repeat;">
+    <div class="page-hero-content reveal-slide-up">
+      <span class="page-hero-tag">The NutriFresh Journal</span>
+      <h1 class="page-hero-title">stories from farm<br>& kitchen table.</h1>
+      <p class="page-hero-subtitle">
+        Explore articles on pasture-raised poultry, Ayurvedic hen diets, egg science myths, animal welfare standards, and healthy living.
+      </p>
+    </div>
+
+    <!-- Organic Bottom Wavy Divider -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f9f7f2"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Featured Article Section -->
+  <section class="page-section beige" id="featured">
+    <div class="blog-featured-card reveal-slide-up">
+      <div class="blog-featured-img-col">
+        <img src="./assets/hen_pasture.png" alt="Featured blog post image" class="blog-featured-img">
+      </div>
+      <div class="blog-featured-content">
+        <span class="blog-category-tag">Featured Story • Farm Stories</span>
+        <h2 class="blog-title-text">The Truth About Free Range vs Cage Free in India</h2>
+        <p class="blog-excerpt-text">
+          In today's egg market, terms like "Free Range" are frequently used loosely to sell standard factory eggs. Learn what RSPCA 100 sq ft/bird pasture standards actually require and how genuine free-range farming impacts egg nutrition.
+        </p>
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+          <span style="font-size: 0.9rem; opacity: 0.75;">August 2026 • 5 min read</span>
+          <a href="#articles" class="btn-pill orange">Read Full Story</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Article Category Filter Chips -->
+    <div class="blog-filter-bar reveal-slide-up" id="articles">
+      <button class="filter-btn-chip active" data-filter="all">All Stories</button>
+      <button class="filter-btn-chip" data-filter="farm">Farm Stories</button>
+      <button class="filter-btn-chip" data-filter="nutrition">Nutrition</button>
+      <button class="filter-btn-chip" data-filter="living">Healthy Living</button>
+      <button class="filter-btn-chip" data-filter="sustainability">Sustainability</button>
+    </div>
+
+    <!-- Article Grid -->
+    <div class="blog-cards-grid reveal-slide-up">
+      <!-- Card 1 -->
+      <article class="blog-card-item" data-category="nutrition">
+        <div class="blog-card-img-wrapper">
+          <img src="./assets/herbal_feed.png" alt="Ayurvedic herbs for hens" class="blog-card-img">
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span>NUTRITION</span>
+            <span>4 MIN READ</span>
+          </div>
+          <h3 class="blog-card-title">Why Our Hens Feed on Brahmi & Turmeric</h3>
+          <p class="blog-card-desc">Discover how 8 therapeutic Ayurvedic herbs boost natural immunity in hens, eliminating any need for antibiotics or synthetic supplements.</p>
+          <a href="#" class="blog-read-link">Read Article →</a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="blog-card-item" data-category="farm">
+        <div class="blog-card-img-wrapper">
+          <img src="./assets/chicken.png" alt="Natural bloom on unwashed eggs" class="blog-card-img">
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span>FARM STORIES</span>
+            <span>3 MIN READ</span>
+          </div>
+          <h3 class="blog-card-title">Never Wash Your Eggs: The Natural Bloom</h3>
+          <p class="blog-card-desc">Why washing eggs actually drives surface bacteria into shell pores. Learn how NutriFresh keeps nest boxes clean so the protective bloom stays intact.</p>
+          <a href="#" class="blog-read-link">Read Article →</a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="blog-card-item" data-category="living">
+        <div class="blog-card-img-wrapper">
+          <img src="./assets/blog_yolk_dish.png" alt="Strong orange yolk visual" class="blog-card-img">
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span>HEALTHY LIVING</span>
+            <span>5 MIN READ</span>
+          </div>
+          <h3 class="blog-card-title">How to Spot a Real Pasture-Raised Orange Yolk</h3>
+          <p class="blog-card-desc">Learn how natural carotenoids from fresh grass, seeds, and outdoor sunshine give yolks a rich golden-orange color and strong upright membrane.</p>
+          <a href="#" class="blog-read-link">Read Article →</a>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="blog-card-item" data-category="sustainability">
+        <div class="blog-card-img-wrapper">
+          <img src="./assets/hen_pasture.png" alt="Hen sanctuary pasture space" class="blog-card-img">
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span>SUSTAINABILITY</span>
+            <span>6 MIN READ</span>
+          </div>
+          <h3 class="blog-card-title">100 Sq Ft Per Bird: Inside an RSPCA Sanctuary</h3>
+          <p class="blog-card-desc">A deep dive into pasture rotation, dust-bathing hollows, wooden night perches, and humane animal welfare standards at Suregrow Farms.</p>
+          <a href="#" class="blog-read-link">Read Article →</a>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="blog-card-item" data-category="nutrition">
+        <div class="blog-card-img-wrapper">
+          <img src="./assets/egg_cartons.png" alt="Summer egg nutrition facts" class="blog-card-img">
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span>NUTRITION</span>
+            <span>4 MIN READ</span>
+          </div>
+          <h3 class="blog-card-title">Debunking Summer Egg Myths: Heat vs Fuel</h3>
+          <p class="blog-card-desc">Does eating eggs produce body heat in summer? We break down the calorie science: 1 egg provides only 84 Kcal (under 4% daily allowance) along with anti-stress vitamins.</p>
+          <a href="#" class="blog-read-link">Read Article →</a>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="blog-card-item" data-category="farm">
+        <div class="blog-card-img-wrapper">
+          <img src="./assets/farmer_portrait.png" alt="Suregrow farmer partnership" class="blog-card-img">
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span>FARM STORIES</span>
+            <span>5 MIN READ</span>
+          </div>
+          <h3 class="blog-card-title">Empowering Local Farmers: Guaranteed Buyback</h3>
+          <p class="blog-card-desc">How Suregrow Farms partners with land owners across South India, offering technical setup, Ayurvedic feed, and fixed guaranteed egg buyback pricing.</p>
+          <a href="#" class="blog-read-link">Read Article →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="wave-divider" style="top: -59px; bottom: auto;">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,160 720,0 1080,80 C1200,100 1320,100 1440,80 L1440,120 L0,120 Z" fill="#f6a21e"></path>
+      </svg>
+    </div>
+
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo-text" style="text-align: left; font-size: 2.2rem; color: var(--navy-blue);">
+          nutrifresh <span class="logo-sub">eggs</span>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Explore</h4>
+        <a href="./index.html" class="footer-link">Home</a>
+        <a href="./eggs.html" class="footer-link">Nutrifresh Eggs</a>
+        <a href="./farms.html" class="footer-link">Our Farms</a>
+        <a href="./farmer.html" class="footer-link">Become a Farmer</a>
+        <a href="./about.html" class="footer-link">About Us</a>
+        <a href="./blog.html" class="footer-link">Blog</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+      </div>
+      <div class="footer-links-col">
+        <h4 class="footer-link-header">Support & Contact</h4>
+        <a href="./index.html#faq" class="footer-link">FAQs</a>
+        <a href="./farmer.html" class="footer-link">Become a Partner</a>
+        <a href="./stores.html" class="footer-link">Store Locator</a>
+        <a href="mailto:contact@nutrifresheggs.com" class="footer-link">Farm Visits</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Suregrow Farms Pvt. Ltd. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./index.js"></script>
+</body>
+</html>
